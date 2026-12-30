@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>إلى اللقاء</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #111; color: #f5f5f5; display: grid; place-items: center; min-height: 100vh; margin: 0; padding: 16px; }
+    .card { max-width: 520px; width: 100%; background: #1b1b1b; border: 1px solid #333; border-radius: 14px; padding: 24px; }
+    h2 { margin-top: 0; margin-bottom: 16px; text-align: center; }
+    a.btn { display: block; width: 100%; padding: 12px; margin-top: 16px; border-radius: 10px; background: #16a34a; color: #fff; font-size: 15px; box-sizing: border-box; text-align: center; text-decoration: none; }
+    .letter { white-space: pre-wrap; line-height: 1.8; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>إلى اللقاء</h2>
+    <div id="letterText" class="letter"></div>
+    <a id="waLink" class="btn" target="_blank" rel="noopener">رد عبر واتساب</a>
+  </div>
+
+  <script>
+    const MESSAGE = `Nour dzl ela kolch jazlk meaya
+Habitk ta3arfi beli james habit wahda gedk we 3omri la rah nhab kifek nti dzl ela kol kelma golthalk
+We ela kol jest derthalk lyom laker tea leam hada sraw fih nezaf mchakil we tjrs nkharj 9al9ti fik habk tsamhi psq 9ader wahd fina yetghamdo aynih we ma yzidoch yethalo dzl dzl bezaaaf madam dok raki ta9ray fih a3arfi beli rabi hez amanto we d3ili brahma`;
+
+    const letterText = document.getElementById("letterText");
+    const waLink = document.getElementById("waLink");
+
+    letterText.textContent = MESSAGE;
+    waLink.href = "https://wa.me/?text=" + encodeURIComponent(MESSAGE);
+  </script>
+</body>
+</html>
